@@ -1,6 +1,6 @@
 cask "vpn-widget" do
-  version "0.3.0"
-  sha256 "47eee99472ac9509661c552679768f94391c774ce5f2aa8cd8df19b0a895d818"
+  version "0.3.1"
+  sha256 "96a94c7d528c94c53441809f4861e3f21f3702736e413ad4ac4d165e435887c4"
 
   url "https://github.com/ya-makariy/vpn-widget/releases/download/v#{version}/VPN-Widget-#{version}.zip"
   name "VPN Widget"
